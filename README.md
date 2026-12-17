@@ -22,7 +22,7 @@ This project aims to:
 
 ## Status
 
-Early planning. No code or data yet.
+Early planning. 
 
 ## Affiliation
 

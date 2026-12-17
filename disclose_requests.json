@@ -1,0 +1,1159 @@
+﻿{
+    "input":  "pypi:requests",
+    "assetType":  "package",
+    "status":  "complete",
+    "hasErrors":  false,
+    "attribution":  {
+                        "confidence":  "high",
+                        "organization":  "Python",
+                        "jurisdiction":  "US"
+                    },
+    "contacts":  [
+                     {
+                         "type":  "vdp",
+                         "purpose":  "instructions",
+                         "value":  "https://github.com/psf/requests/security/policy",
+                         "confidence":  "high",
+                         "source":  "github-security-md",
+                         "label":  "Repository Security Policy (SECURITY.md)",
+                         "verified":  true,
+                         "entity":  "psf/requests",
+                         "entityKey":  "repository:github:psf/requests",
+                         "relation":  "vendor",
+                         "routeClass":  "first_party"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://github.com/psf/requests/security/advisories/new",
+                         "source":  "github-security-md",
+                         "purpose":  "intake",
+                         "confidence":  "high",
+                         "verified":  true,
+                         "label":  "Policy-designated GitHub Private Reporting",
+                         "entity":  "psf/requests",
+                         "entityKey":  "repository:github:psf/requests",
+                         "relation":  "vendor",
+                         "deliveryAgent":  "GitHub",
+                         "routeClass":  "authorized_agent"
+                     },
+                     {
+                         "type":  "email",
+                         "value":  "security@python.org",
+                         "confidence":  "medium",
+                         "source":  "security-page-probe",
+                         "label":  "Decoded email on python.org",
+                         "verified":  true,
+                         "entity":  "Python",
+                         "entityKey":  "python",
+                         "relation":  "host",
+                         "routeClass":  "related_party"
+                     },
+                     {
+                         "type":  "cna",
+                         "value":  "cna@python.org",
+                         "confidence":  "medium",
+                         "source":  "cna-roster",
+                         "label":  "CVE allocation — Python Software Foundation · scope: Only supported and end-of-life Python versions available at https://python.org/downloads and pip versions available at https://pypi.org/project/pip , Pallets projects available …",
+                         "verified":  false,
+                         "entity":  "Python Software Foundation (CNA)",
+                         "entityKey":  "cna:psf",
+                         "relation":  "disclosure_agent",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "cert",
+                         "value":  "https://www.kb.cert.org/vuls/report/",
+                         "confidence":  "low",
+                         "source":  "cert",
+                         "label":  "CERT/CC (VINCE)",
+                         "verified":  true,
+                         "entity":  "CERT/CC (VINCE)",
+                         "entityKey":  "coordinator",
+                         "relation":  "coordinator",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "cert",
+                         "value":  "cert@cert.org",
+                         "confidence":  "low",
+                         "source":  "cert",
+                         "label":  "CERT/CC Email",
+                         "verified":  true,
+                         "entity":  "CERT/CC Email",
+                         "entityKey":  "coordinator",
+                         "relation":  "coordinator",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "email",
+                         "value":  "me@kennethreitz.org",
+                         "confidence":  "medium",
+                         "source":  "pypi-registry",
+                         "purpose":  "reference",
+                         "label":  "Package Author: Unknown",
+                         "verified":  true,
+                         "entity":  "Package maintainer — Unknown",
+                         "entityKey":  "maintainer:unknown",
+                         "relation":  "maintainer",
+                         "routeClass":  "responsible_operator"
+                     },
+                     {
+                         "type":  "security_txt",
+                         "value":  "https://www.python.org/dev/security/",
+                         "confidence":  "high",
+                         "source":  "security-txt",
+                         "label":  "Security Contact (security.txt on python.org)",
+                         "verified":  true,
+                         "entity":  "Python",
+                         "entityKey":  "python",
+                         "relation":  "host",
+                         "routeClass":  "related_party",
+                         "policyScope":  {
+                                             "kind":  "component",
+                                             "label":  "Python",
+                                             "sourceUrl":  "https://www.python.org/about/help/",
+                                             "applicability":  "other"
+                                         },
+                         "scopeNote":  "Python",
+                         "purpose":  "reference"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://www.python.org/dev/security",
+                         "confidence":  "high",
+                         "source":  "security-page-probe",
+                         "label":  "Vulnerability Disclosure Policy (python.org)",
+                         "verified":  true,
+                         "entity":  "Python",
+                         "entityKey":  "python",
+                         "relation":  "host",
+                         "routeClass":  "related_party",
+                         "policyScope":  {
+                                             "kind":  "component",
+                                             "label":  "Python",
+                                             "sourceUrl":  "https://www.python.org/about/help/",
+                                             "applicability":  "other"
+                                         },
+                         "scopeNote":  "Python",
+                         "purpose":  "reference"
+                     },
+                     {
+                         "type":  "web_form",
+                         "value":  "https://www.python.org/dev/security/",
+                         "source":  "security-page-probe",
+                         "confidence":  "high",
+                         "verified":  true,
+                         "label":  "Publisher-designated reporting form",
+                         "policyScope":  {
+                                             "kind":  "component",
+                                             "label":  "Python",
+                                             "sourceUrl":  "https://www.python.org/about/help/",
+                                             "applicability":  "other"
+                                         },
+                         "scopeNote":  "Python",
+                         "purpose":  "reference",
+                         "entity":  "Python",
+                         "entityKey":  "python",
+                         "relation":  "host",
+                         "routeClass":  "related_party"
+                     }
+                 ],
+    "details":  {
+                    "pypi":  {
+                                 "name":  "requests",
+                                 "version":  "2.34.2",
+                                 "author":  null,
+                                 "authorEmail":  "Kenneth Reitz \u003cme@kennethreitz.org\u003e",
+                                 "homepage":  null,
+                                 "projectUrls":  {
+                                                     "Documentation":  "https://requests.readthedocs.io",
+                                                     "Source":  "https://github.com/psf/requests"
+                                                 },
+                                 "repositoryIdentities":  [
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "psf",
+                                                                  "repo":  "requests",
+                                                                  "url":  "https://github.com/psf/requests",
+                                                                  "source":  "https://github.com/psf/requests"
+                                                              }
+                                                          ],
+                                 "descriptionRepository":  {
+                                                               "outcome":  "structured-repository-present"
+                                                           },
+                                 "sourceOutcome":  "found",
+                                 "license":  "Apache-2.0"
+                             },
+                    "maintainerEmails":  {
+                                             "totalEmails":  2,
+                                             "orgDomains":  [
+                                                                "kennethreitz.org"
+                                                            ]
+                                         },
+                    "cert":  {
+                                 "inferredCountry":  "US",
+                                 "resolution":  "country",
+                                 "certName":  "CERT/CC"
+                             },
+                    "ownerContactFound":  true,
+                    "inputAdvice":  {
+                                        "assetType":  "package",
+                                        "normalized":  "pypi:requests",
+                                        "explicit":  false,
+                                        "status":  "ready",
+                                        "code":  "interpreted",
+                                        "message":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "suggestion":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "actions":  [
+
+                                                    ]
+                                    },
+                    "stepTimings":  {
+                                        "lookupWallMs":  8035,
+                                        "stepMsSum":  17493,
+                                        "unaccountedMs":  7,
+                                        "firstStrongContactMs":  8034,
+                                        "firstOwnerRouteMs":  8034,
+                                        "count":  107,
+                                        "steps":  [
+                                                      {
+                                                          "name":  "security-page-probe",
+                                                          "ms":  2745
+                                                      },
+                                                      {
+                                                          "name":  "security-page-probe",
+                                                          "ms":  2013
+                                                      },
+                                                      {
+                                                          "name":  "security-page-probe",
+                                                          "ms":  1863
+                                                      },
+                                                      {
+                                                          "name":  "diodb",
+                                                          "ms":  1565
+                                                      },
+                                                      {
+                                                          "name":  "diodb",
+                                                          "ms":  1060
+                                                      },
+                                                      {
+                                                          "name":  "security-txt-apex",
+                                                          "ms":  940
+                                                      },
+                                                      {
+                                                          "name":  "directory-api",
+                                                          "ms":  835
+                                                      },
+                                                      {
+                                                          "name":  "repo-dispatcher",
+                                                          "ms":  768
+                                                      },
+                                                      {
+                                                          "name":  "directory-api",
+                                                          "ms":  565
+                                                      },
+                                                      {
+                                                          "name":  "security-txt-apex",
+                                                          "ms":  467
+                                                      }
+                                                  ]
+                                    },
+                    "phasedCancellationShadow":  {
+                                                     "mode":  "shadow",
+                                                     "routingImpact":  "none",
+                                                     "eligible":  true,
+                                                     "checkpointMs":  8034,
+                                                     "decisiveRoute":  "owner-qualified",
+                                                     "deferredStepsAfterCheckpoint":  [
+
+                                                                                      ],
+                                                     "potentialAvoidedMs":  0,
+                                                     "guardrail":  "Observation only. Authoritative security.txt/DNS TXT and primary owner-policy checks are never cancellation candidates."
+                                                 }
+                },
+    "dataSources":  [
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.575Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-maintainer-emails",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.590Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "registry-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.815Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "repository-publisher-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.829Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.829Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "repo-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.584Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-txt-host",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "chaos-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "domainsproject-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ct-names",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "web-metadata",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "infra-fingerprint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ads-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "well-known-files",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "whoisgenius-attribution",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "domain-org-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "commoncrawl-history",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "convention-email",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "github-verified-domain-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.613Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "spf-chain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.658Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "caa-contacts",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.711Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "dns-soa",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.752Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.784Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "tls-cert-org",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.787Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "dns-security-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.790Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "rdap-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:35.993Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "security-txt-apex",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:36.052Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:36.152Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "diodb",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:37.151Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-page-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.336Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "chaos-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "domainsproject-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ct-names",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "web-metadata",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "infra-fingerprint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ads-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "well-known-files",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "whoisgenius-attribution",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "domain-org-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "commoncrawl-history",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "convention-email",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "github-verified-domain-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.356Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "caa-contacts",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.396Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "dns-soa",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.402Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "rdap-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.412Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "spf-chain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.417Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "dns-security-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.449Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.473Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "tls-cert-org",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.485Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-txt-host",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:38.701Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:39.176Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-txt-apex",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:39.277Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "diodb",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:39.400Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-page-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.206Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "product-alias",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-guess",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "gemini-org-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cna-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-hint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.211Z",
+                            "confidence":  1
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.223Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "org-vdp-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.223Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.223Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "first-psirt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.224Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.263Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "wikidata-org-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.590Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "security-txt-host",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "chaos-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "domainsproject-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ct-names",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "web-metadata",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "infra-fingerprint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ads-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "well-known-files",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "whoisgenius-attribution",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "domain-org-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "commoncrawl-history",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "convention-email",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "security-txt-apex",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "github-verified-domain-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.605Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "diodb",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.606Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "spf-chain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.674Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "dns-soa",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.674Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "dns-security-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.674Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "caa-contacts",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.674Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "rdap-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.675Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.711Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "tls-cert-org",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:40.713Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-page-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:42.607Z",
+                            "confidence":  3
+                        }
+                    ],
+    "chains":  [
+                   {
+                       "from":  "package:pypi:requests",
+                       "to":  "repository:https://github.com/psf/requests",
+                       "reason":  "PyPI project URL: Source"
+                   },
+                   {
+                       "from":  "repository:https://github.com/psf/requests",
+                       "to":  "url:https://python.org/psf/github",
+                       "reason":  "GitHub org/user profile website"
+                   },
+                   {
+                       "from":  "repository:https://github.com/psf/requests",
+                       "to":  "url:https://requests.readthedocs.io/en/latest/",
+                       "reason":  "GitHub repo homepage"
+                   },
+                   {
+                       "from":  "repository:https://github.com/psf/requests",
+                       "to":  "organization:python software foundation",
+                       "reason":  "GitHub repo owner: psf"
+                   },
+                   {
+                       "from":  "organization:python software foundation",
+                       "to":  "domain:python.org",
+                       "reason":  "Wikidata candidate Q83818 (Python Software Foundation) official website (P856)",
+                       "relation":  "weak_inference"
+                   }
+               ],
+    "contactGroups":  [
+                          {
+                              "entity":  "psf/requests",
+                              "entityKey":  "repository:github:psf/requests",
+                              "relation":  "vendor",
+                              "routeClass":  "first_party",
+                              "rationale":  "First-party reporting route: vdp.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "vdp",
+                                                   "purpose":  "instructions",
+                                                   "value":  "https://github.com/psf/requests/security/policy",
+                                                   "confidence":  "high",
+                                                   "source":  "github-security-md",
+                                                   "label":  "Repository Security Policy (SECURITY.md)",
+                                                   "verified":  true,
+                                                   "entity":  "psf/requests",
+                                                   "entityKey":  "repository:github:psf/requests",
+                                                   "relation":  "vendor",
+                                                   "routeClass":  "first_party"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://github.com/psf/requests/security/advisories/new",
+                                                   "source":  "github-security-md",
+                                                   "purpose":  "intake",
+                                                   "confidence":  "high",
+                                                   "verified":  true,
+                                                   "label":  "Policy-designated GitHub Private Reporting",
+                                                   "entity":  "psf/requests",
+                                                   "entityKey":  "repository:github:psf/requests",
+                                                   "relation":  "vendor",
+                                                   "deliveryAgent":  "GitHub",
+                                                   "routeClass":  "authorized_agent"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Package maintainer — Unknown",
+                              "entityKey":  "maintainer:unknown",
+                              "relation":  "maintainer",
+                              "routeClass":  "responsible_operator",
+                              "rationale":  "Responsible steward/operator route: email.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "email",
+                                                   "value":  "me@kennethreitz.org",
+                                                   "confidence":  "medium",
+                                                   "source":  "pypi-registry",
+                                                   "purpose":  "reference",
+                                                   "label":  "Package Author: Unknown",
+                                                   "verified":  true,
+                                                   "entity":  "Package maintainer — Unknown",
+                                                   "entityKey":  "maintainer:unknown",
+                                                   "relation":  "maintainer",
+                                                   "routeClass":  "responsible_operator"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Python",
+                              "entityKey":  "python",
+                              "relation":  "host",
+                              "routeClass":  "related_party",
+                              "scopeNote":  "Reached as hosting/infrastructure for the looked-up asset — may forward to, or differ from, the asset owner.",
+                              "rationale":  "Related-party route that may help forward the report: email.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "email",
+                                                   "value":  "security@python.org",
+                                                   "confidence":  "medium",
+                                                   "source":  "security-page-probe",
+                                                   "label":  "Decoded email on python.org",
+                                                   "verified":  true,
+                                                   "entity":  "Python",
+                                                   "entityKey":  "python",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party"
+                                               },
+                                               {
+                                                   "type":  "security_txt",
+                                                   "value":  "https://www.python.org/dev/security/",
+                                                   "confidence":  "high",
+                                                   "source":  "security-txt",
+                                                   "label":  "Security Contact (security.txt on python.org)",
+                                                   "verified":  true,
+                                                   "entity":  "Python",
+                                                   "entityKey":  "python",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party",
+                                                   "policyScope":  {
+                                                                       "kind":  "component",
+                                                                       "label":  "Python",
+                                                                       "sourceUrl":  "https://www.python.org/about/help/",
+                                                                       "applicability":  "other"
+                                                                   },
+                                                   "scopeNote":  "Python",
+                                                   "purpose":  "reference"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://www.python.org/dev/security",
+                                                   "confidence":  "high",
+                                                   "source":  "security-page-probe",
+                                                   "label":  "Vulnerability Disclosure Policy (python.org)",
+                                                   "verified":  true,
+                                                   "entity":  "Python",
+                                                   "entityKey":  "python",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party",
+                                                   "policyScope":  {
+                                                                       "kind":  "component",
+                                                                       "label":  "Python",
+                                                                       "sourceUrl":  "https://www.python.org/about/help/",
+                                                                       "applicability":  "other"
+                                                                   },
+                                                   "scopeNote":  "Python",
+                                                   "purpose":  "reference"
+                                               },
+                                               {
+                                                   "type":  "web_form",
+                                                   "value":  "https://www.python.org/dev/security/",
+                                                   "source":  "security-page-probe",
+                                                   "confidence":  "high",
+                                                   "verified":  true,
+                                                   "label":  "Publisher-designated reporting form",
+                                                   "policyScope":  {
+                                                                       "kind":  "component",
+                                                                       "label":  "Python",
+                                                                       "sourceUrl":  "https://www.python.org/about/help/",
+                                                                       "applicability":  "other"
+                                                                   },
+                                                   "scopeNote":  "Python",
+                                                   "purpose":  "reference",
+                                                   "entity":  "Python",
+                                                   "entityKey":  "python",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Python Software Foundation (CNA)",
+                              "entityKey":  "cna:psf",
+                              "relation":  "disclosure_agent",
+                              "routeClass":  "coordinator",
+                              "scopeNote":  "Accepts or coordinates reports for the owner; this intermediary is not being presented as the owner.",
+                              "rationale":  "Coordination fallback: cna.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "cna",
+                                                   "value":  "cna@python.org",
+                                                   "confidence":  "medium",
+                                                   "source":  "cna-roster",
+                                                   "label":  "CVE allocation — Python Software Foundation · scope: Only supported and end-of-life Python versions available at https://python.org/downloads and pip versions available at https://pypi.org/project/pip , Pallets projects available …",
+                                                   "verified":  false,
+                                                   "entity":  "Python Software Foundation (CNA)",
+                                                   "entityKey":  "cna:psf",
+                                                   "relation":  "disclosure_agent",
+                                                   "routeClass":  "coordinator"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "CERT/CC (VINCE)",
+                              "entityKey":  "coordinator",
+                              "relation":  "coordinator",
+                              "routeClass":  "coordinator",
+                              "rationale":  "Coordination fallback: cert.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "cert",
+                                                   "value":  "https://www.kb.cert.org/vuls/report/",
+                                                   "confidence":  "low",
+                                                   "source":  "cert",
+                                                   "label":  "CERT/CC (VINCE)",
+                                                   "verified":  true,
+                                                   "entity":  "CERT/CC (VINCE)",
+                                                   "entityKey":  "coordinator",
+                                                   "relation":  "coordinator",
+                                                   "routeClass":  "coordinator"
+                                               },
+                                               {
+                                                   "type":  "cert",
+                                                   "value":  "cert@cert.org",
+                                                   "confidence":  "low",
+                                                   "source":  "cert",
+                                                   "label":  "CERT/CC Email",
+                                                   "verified":  true,
+                                                   "entity":  "CERT/CC Email",
+                                                   "entityKey":  "coordinator",
+                                                   "relation":  "coordinator",
+                                                   "routeClass":  "coordinator"
+                                               }
+                                           ]
+                          }
+                      ],
+    "routeSummary":  {
+                         "recommendedContactIndex":  1,
+                         "routeClass":  "authorized_agent",
+                         "headline":  "Authorized reporting route found",
+                         "strongLead":  false,
+                         "firstPartyFound":  true,
+                         "ownerRouteFound":  true,
+                         "coordinatorAvailable":  true
+                     },
+    "requestId":  "req_cb3f2e9e-d10c-42c1-a732-5cb672f15e01",
+    "timestamp":  "2026-12-16T21:04:42.614Z",
+    "notice":  {
+                   "code":  "keyless",
+                   "message":  "This lookup was made without an API key. A free API key raises your rate limits. How to get one: https://lookup.disclose.io/#developers",
+                   "url":  "https://lookup.disclose.io/#developers"
+               }
+}

@@ -1,0 +1,934 @@
+﻿{
+    "input":  "pypi:airbyte-cdk",
+    "assetType":  "package",
+    "status":  "complete",
+    "hasErrors":  false,
+    "attribution":  {
+                        "confidence":  "low",
+                        "organization":  "Airbyte"
+                    },
+    "contacts":  [
+                     {
+                         "type":  "vdp",
+                         "value":  "https://airbyte.com/security/vdp",
+                         "source":  "github-security-md",
+                         "verified":  true,
+                         "confidence":  "high",
+                         "entity":  "airbytehq/airbyte-python-cdk",
+                         "entityKey":  "repository:github:airbytehq/airbyte-python-cdk",
+                         "relation":  "vendor",
+                         "label":  "Disclosure route (repository policy)",
+                         "routeClass":  "first_party"
+                     },
+                     {
+                         "type":  "vdp",
+                         "purpose":  "instructions",
+                         "value":  "https://github.com/airbytehq/airbyte-python-cdk/security/policy",
+                         "confidence":  "high",
+                         "source":  "github-security-md",
+                         "label":  "Repository Security Policy (SECURITY.md)",
+                         "verified":  true,
+                         "entity":  "airbytehq/airbyte-python-cdk",
+                         "entityKey":  "repository:github:airbytehq/airbyte-python-cdk",
+                         "relation":  "vendor",
+                         "routeClass":  "first_party"
+                     },
+                     {
+                         "type":  "security_txt",
+                         "value":  "https://airbyte.com/security/vdp",
+                         "confidence":  "high",
+                         "source":  "security-txt",
+                         "label":  "Security Contact (security.txt on airbyte.com)",
+                         "verified":  true,
+                         "entity":  "airbyte.com",
+                         "entityKey":  "airbyte.com",
+                         "relation":  "host",
+                         "routeClass":  "related_party"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://airbyte.com/security",
+                         "confidence":  "high",
+                         "source":  "security-page-probe",
+                         "label":  "Vulnerability Disclosure Policy (airbyte.com)",
+                         "verified":  true,
+                         "entity":  "airbyte.com",
+                         "entityKey":  "airbyte.com",
+                         "relation":  "host",
+                         "routeClass":  "related_party"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://docs.airbyte.com/platform/operating-airbyte/security",
+                         "confidence":  "high",
+                         "source":  "security-page-probe",
+                         "label":  "Vulnerability Disclosure Policy (airbyte.com)",
+                         "verified":  true,
+                         "entity":  "airbyte.com",
+                         "entityKey":  "airbyte.com",
+                         "relation":  "host",
+                         "routeClass":  "related_party"
+                     },
+                     {
+                         "type":  "cert",
+                         "value":  "https://www.kb.cert.org/vuls/report/",
+                         "confidence":  "low",
+                         "source":  "cert",
+                         "label":  "CERT/CC (Global Coordinator; may redirect)",
+                         "verified":  true,
+                         "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                         "entityKey":  "coordinator",
+                         "relation":  "coordinator",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "email",
+                         "value":  "contact@airbyte.io",
+                         "confidence":  "medium",
+                         "source":  "pypi-registry",
+                         "purpose":  "reference",
+                         "label":  "Package Author: Airbyte",
+                         "verified":  true,
+                         "entity":  "Package maintainer — Airbyte",
+                         "entityKey":  "maintainer:airbyte",
+                         "relation":  "maintainer",
+                         "routeClass":  "responsible_operator"
+                     }
+                 ],
+    "details":  {
+                    "pypi":  {
+                                 "name":  "airbyte-cdk",
+                                 "version":  "7.51.3",
+                                 "author":  "Airbyte",
+                                 "authorEmail":  "contact@airbyte.io",
+                                 "homepage":  "https://airbyte.com",
+                                 "projectUrls":  {
+                                                     "Documentation":  "https://docs.airbyte.io/",
+                                                     "Homepage":  "https://airbyte.com",
+                                                     "Repository":  "https://github.com/airbytehq/airbyte-python-cdk"
+                                                 },
+                                 "repositoryIdentities":  [
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "airbytehq",
+                                                                  "repo":  "airbyte-python-cdk",
+                                                                  "url":  "https://github.com/airbytehq/airbyte-python-cdk",
+                                                                  "source":  "https://github.com/airbytehq/airbyte-python-cdk"
+                                                              }
+                                                          ],
+                                 "descriptionRepository":  {
+                                                               "outcome":  "structured-repository-present"
+                                                           },
+                                 "sourceOutcome":  "found",
+                                 "license":  "MIT"
+                             },
+                    "maintainerEmails":  {
+                                             "totalEmails":  1,
+                                             "orgDomains":  [
+                                                                "airbyte.io"
+                                                            ]
+                                         },
+                    "cert":  {
+                                 "inferredCountry":  null,
+                                 "resolution":  "universal",
+                                 "certName":  "CERT/CC"
+                             },
+                    "ownerContactFound":  true,
+                    "inputAdvice":  {
+                                        "assetType":  "package",
+                                        "normalized":  "pypi:airbyte-cdk",
+                                        "explicit":  false,
+                                        "status":  "ready",
+                                        "code":  "interpreted",
+                                        "message":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "suggestion":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "actions":  [
+
+                                                    ]
+                                    },
+                    "stepTimings":  {
+                                        "lookupWallMs":  7116,
+                                        "stepMsSum":  14236,
+                                        "unaccountedMs":  6,
+                                        "firstStrongContactMs":  7115,
+                                        "firstOwnerRouteMs":  7115,
+                                        "count":  92,
+                                        "steps":  [
+                                                      {
+                                                          "name":  "security-page-probe",
+                                                          "ms":  2709
+                                                      },
+                                                      {
+                                                          "name":  "diodb",
+                                                          "ms":  2014
+                                                      },
+                                                      {
+                                                          "name":  "repo-dispatcher",
+                                                          "ms":  1572
+                                                      },
+                                                      {
+                                                          "name":  "security-page-probe",
+                                                          "ms":  1502
+                                                      },
+                                                      {
+                                                          "name":  "directory-api",
+                                                          "ms":  548
+                                                      },
+                                                      {
+                                                          "name":  "rdap-domain",
+                                                          "ms":  547
+                                                      },
+                                                      {
+                                                          "name":  "directory-api",
+                                                          "ms":  500
+                                                      },
+                                                      {
+                                                          "name":  "diodb",
+                                                          "ms":  461
+                                                      },
+                                                      {
+                                                          "name":  "rdap-domain",
+                                                          "ms":  375
+                                                      },
+                                                      {
+                                                          "name":  "registry-dispatcher",
+                                                          "ms":  351
+                                                      }
+                                                  ]
+                                    },
+                    "phasedCancellationShadow":  {
+                                                     "mode":  "shadow",
+                                                     "routingImpact":  "none",
+                                                     "eligible":  true,
+                                                     "checkpointMs":  7115,
+                                                     "decisiveRoute":  "owner-qualified",
+                                                     "deferredStepsAfterCheckpoint":  [
+
+                                                                                      ],
+                                                     "potentialAvoidedMs":  0,
+                                                     "guardrail":  "Observation only. Authoritative security.txt/DNS TXT and primary owner-policy checks are never cancellation candidates."
+                                                 }
+                },
+    "dataSources":  [
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.191Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-maintainer-emails",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.253Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "registry-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.542Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-txt-host",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "chaos-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "domainsproject-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ct-names",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "web-metadata",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "infra-fingerprint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ads-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "well-known-files",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "whoisgenius-attribution",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "domain-org-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "commoncrawl-history",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "convention-email",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "github-verified-domain-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.568Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "dns-soa",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.593Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "tls-cert-org",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.666Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "spf-chain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.667Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "dns-security-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.667Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.692Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "caa-contacts",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.693Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "security-txt-apex",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.823Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "rdap-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:27.921Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:28.092Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-page-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.049Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "diodb",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.558Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "product-alias",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.563Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.563Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-guess",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.563Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "gemini-org-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.563Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cna-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.564Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.564Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.564Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-hint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.564Z",
+                            "confidence":  1
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.569Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "org-vdp-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.570Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.570Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "first-psirt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.570Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.609Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "wikidata-org-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.775Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "repository-publisher-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.800Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:29.801Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "repo-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.348Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "security-txt-host",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "chaos-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "domainsproject-subdomain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ct-names",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "web-metadata",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "infra-fingerprint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "ads-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "well-known-files",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "whoisgenius-attribution",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "domain-org-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "commoncrawl-history",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "convention-email",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.376Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.377Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "github-verified-domain-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.377Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.455Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "tls-cert-org",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.458Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "caa-contacts",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.485Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "dns-soa",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.487Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "dns-security-txt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.526Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "spf-chain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.528Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "security-txt-apex",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.658Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "diodb",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.811Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "directory-api",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.851Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "rdap-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:31.899Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "security-page-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.063Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "product-alias",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.069Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.069Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-guess",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.069Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "gemini-org-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.069Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cna-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.069Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.070Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.070Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-hint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.070Z",
+                            "confidence":  1
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.074Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "org-vdp-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.074Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.074Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "first-psirt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.074Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.107Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "wikidata-org-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:34.304Z",
+                            "confidence":  3
+                        }
+                    ],
+    "chains":  [
+                   {
+                       "from":  "package:pypi:airbyte-cdk",
+                       "to":  "url:https://airbyte.com",
+                       "reason":  "PyPI homepage: Homepage"
+                   },
+                   {
+                       "from":  "url:https://airbyte.com",
+                       "to":  "organization:airbyte inc",
+                       "reason":  "RDAP registrant organization"
+                   },
+                   {
+                       "from":  "package:pypi:airbyte-cdk",
+                       "to":  "repository:https://github.com/airbytehq/airbyte-python-cdk",
+                       "reason":  "PyPI project URL: Repository"
+                   },
+                   {
+                       "from":  "repository:https://github.com/airbytehq/airbyte-python-cdk",
+                       "to":  "url:https://airbyte.io",
+                       "reason":  "GitHub org/user profile website"
+                   },
+                   {
+                       "from":  "repository:https://github.com/airbytehq/airbyte-python-cdk",
+                       "to":  "organization:airbyte",
+                       "reason":  "GitHub repo owner: airbytehq"
+                   }
+               ],
+    "contactGroups":  [
+                          {
+                              "entity":  "airbytehq/airbyte-python-cdk",
+                              "entityKey":  "repository:github:airbytehq/airbyte-python-cdk",
+                              "relation":  "vendor",
+                              "routeClass":  "first_party",
+                              "rationale":  "First-party reporting route: vdp.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://airbyte.com/security/vdp",
+                                                   "source":  "github-security-md",
+                                                   "verified":  true,
+                                                   "confidence":  "high",
+                                                   "entity":  "airbytehq/airbyte-python-cdk",
+                                                   "entityKey":  "repository:github:airbytehq/airbyte-python-cdk",
+                                                   "relation":  "vendor",
+                                                   "label":  "Disclosure route (repository policy)",
+                                                   "routeClass":  "first_party"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "purpose":  "instructions",
+                                                   "value":  "https://github.com/airbytehq/airbyte-python-cdk/security/policy",
+                                                   "confidence":  "high",
+                                                   "source":  "github-security-md",
+                                                   "label":  "Repository Security Policy (SECURITY.md)",
+                                                   "verified":  true,
+                                                   "entity":  "airbytehq/airbyte-python-cdk",
+                                                   "entityKey":  "repository:github:airbytehq/airbyte-python-cdk",
+                                                   "relation":  "vendor",
+                                                   "routeClass":  "first_party"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Package maintainer — Airbyte",
+                              "entityKey":  "maintainer:airbyte",
+                              "relation":  "maintainer",
+                              "routeClass":  "responsible_operator",
+                              "rationale":  "Responsible steward/operator route: email.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "email",
+                                                   "value":  "contact@airbyte.io",
+                                                   "confidence":  "medium",
+                                                   "source":  "pypi-registry",
+                                                   "purpose":  "reference",
+                                                   "label":  "Package Author: Airbyte",
+                                                   "verified":  true,
+                                                   "entity":  "Package maintainer — Airbyte",
+                                                   "entityKey":  "maintainer:airbyte",
+                                                   "relation":  "maintainer",
+                                                   "routeClass":  "responsible_operator"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "airbyte.com",
+                              "entityKey":  "airbyte.com",
+                              "relation":  "host",
+                              "routeClass":  "related_party",
+                              "scopeNote":  "Reached as hosting/infrastructure for the looked-up asset — may forward to, or differ from, the asset owner.",
+                              "rationale":  "Related-party route that may help forward the report: security_txt.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "security_txt",
+                                                   "value":  "https://airbyte.com/security/vdp",
+                                                   "confidence":  "high",
+                                                   "source":  "security-txt",
+                                                   "label":  "Security Contact (security.txt on airbyte.com)",
+                                                   "verified":  true,
+                                                   "entity":  "airbyte.com",
+                                                   "entityKey":  "airbyte.com",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://airbyte.com/security",
+                                                   "confidence":  "high",
+                                                   "source":  "security-page-probe",
+                                                   "label":  "Vulnerability Disclosure Policy (airbyte.com)",
+                                                   "verified":  true,
+                                                   "entity":  "airbyte.com",
+                                                   "entityKey":  "airbyte.com",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://docs.airbyte.com/platform/operating-airbyte/security",
+                                                   "confidence":  "high",
+                                                   "source":  "security-page-probe",
+                                                   "label":  "Vulnerability Disclosure Policy (airbyte.com)",
+                                                   "verified":  true,
+                                                   "entity":  "airbyte.com",
+                                                   "entityKey":  "airbyte.com",
+                                                   "relation":  "host",
+                                                   "routeClass":  "related_party"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                              "entityKey":  "coordinator",
+                              "relation":  "coordinator",
+                              "routeClass":  "coordinator",
+                              "rationale":  "Coordination fallback: cert.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "cert",
+                                                   "value":  "https://www.kb.cert.org/vuls/report/",
+                                                   "confidence":  "low",
+                                                   "source":  "cert",
+                                                   "label":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "verified":  true,
+                                                   "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "entityKey":  "coordinator",
+                                                   "relation":  "coordinator",
+                                                   "routeClass":  "coordinator"
+                                               }
+                                           ]
+                          }
+                      ],
+    "routeSummary":  {
+                         "recommendedContactIndex":  0,
+                         "routeClass":  "first_party",
+                         "headline":  "First-party reporting route found",
+                         "strongLead":  false,
+                         "firstPartyFound":  true,
+                         "ownerRouteFound":  true,
+                         "coordinatorAvailable":  true
+                     },
+    "requestId":  "req_dcb9a419-dcaa-4e53-81a0-60e5c8297aec",
+    "timestamp":  "2026-12-16T21:04:34.309Z",
+    "notice":  {
+                   "code":  "keyless",
+                   "message":  "This lookup was made without an API key. A free API key raises your rate limits. How to get one: https://lookup.disclose.io/#developers",
+                   "url":  "https://lookup.disclose.io/#developers"
+               }
+}

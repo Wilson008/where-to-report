@@ -1,0 +1,389 @@
+﻿{
+    "input":  "pypi:python-dateutil",
+    "assetType":  "package",
+    "status":  "complete",
+    "hasErrors":  false,
+    "attribution":  {
+                        "confidence":  "low",
+                        "organization":  "dateutil"
+                    },
+    "contacts":  [
+                     {
+                         "type":  "vdp",
+                         "value":  "https://github.com/dateutil/dateutil/security/advisories/new",
+                         "confidence":  "medium",
+                         "source":  "github-security-md",
+                         "label":  "GitHub Private Vulnerability Reporting",
+                         "verified":  true,
+                         "entity":  "dateutil/dateutil",
+                         "entityKey":  "repository:github:dateutil/dateutil",
+                         "relation":  "vendor",
+                         "deliveryAgent":  "GitHub",
+                         "routeClass":  "authorized_agent"
+                     },
+                     {
+                         "type":  "cert",
+                         "value":  "https://www.kb.cert.org/vuls/report/",
+                         "confidence":  "low",
+                         "source":  "cert",
+                         "label":  "CERT/CC (Global Coordinator; may redirect)",
+                         "verified":  true,
+                         "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                         "entityKey":  "coordinator",
+                         "relation":  "coordinator",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "email",
+                         "value":  "gustavo@niemeyer.net",
+                         "confidence":  "medium",
+                         "source":  "pypi-registry",
+                         "purpose":  "reference",
+                         "label":  "Package Author: Unknown",
+                         "verified":  true,
+                         "entity":  "Package maintainer — Unknown",
+                         "entityKey":  "maintainer:unknown",
+                         "relation":  "maintainer",
+                         "routeClass":  "responsible_operator"
+                     }
+                 ],
+    "details":  {
+                    "pypi":  {
+                                 "name":  "python-dateutil",
+                                 "version":  "4.0.0",
+                                 "author":  null,
+                                 "authorEmail":  "Gustavo Niemeyer \u003cgustavo@niemeyer.net\u003e",
+                                 "homepage":  null,
+                                 "projectUrls":  {
+                                                     "Documentation":  "https://dateutil.readthedocs.io/en/stable/",
+                                                     "Homepage":  "https://github.com/dateutil/dateutil",
+                                                     "Source":  "https://github.com/dateutil/dateutil"
+                                                 },
+                                 "repositoryIdentities":  [
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "dateutil",
+                                                                  "repo":  "dateutil",
+                                                                  "url":  "https://github.com/dateutil/dateutil",
+                                                                  "source":  "https://github.com/dateutil/dateutil"
+                                                              },
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "dateutil",
+                                                                  "repo":  "dateutil",
+                                                                  "url":  "https://github.com/dateutil/dateutil",
+                                                                  "source":  "https://github.com/dateutil/dateutil"
+                                                              }
+                                                          ],
+                                 "descriptionRepository":  {
+                                                               "outcome":  "structured-repository-present"
+                                                           },
+                                 "sourceOutcome":  "found",
+                                 "license":  null
+                             },
+                    "maintainerEmails":  {
+                                             "totalEmails":  2,
+                                             "orgDomains":  [
+                                                                "niemeyer.net",
+                                                                "python.org"
+                                                            ]
+                                         },
+                    "cert":  {
+                                 "inferredCountry":  null,
+                                 "resolution":  "universal",
+                                 "certName":  "CERT/CC"
+                             },
+                    "ownerContactFound":  true,
+                    "inputAdvice":  {
+                                        "assetType":  "package",
+                                        "normalized":  "pypi:python-dateutil",
+                                        "explicit":  false,
+                                        "status":  "ready",
+                                        "code":  "interpreted",
+                                        "message":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "suggestion":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "actions":  [
+
+                                                    ]
+                                    },
+                    "stepTimings":  {
+                                        "lookupWallMs":  1836,
+                                        "stepMsSum":  1999,
+                                        "unaccountedMs":  4,
+                                        "firstStrongContactMs":  1835,
+                                        "firstOwnerRouteMs":  1835,
+                                        "count":  20,
+                                        "steps":  [
+                                                      {
+                                                          "name":  "repo-dispatcher",
+                                                          "ms":  1257
+                                                      },
+                                                      {
+                                                          "name":  "wikidata-org-lookup",
+                                                          "ms":  411
+                                                      },
+                                                      {
+                                                          "name":  "registry-dispatcher",
+                                                          "ms":  162
+                                                      },
+                                                      {
+                                                          "name":  "bounty-platforms",
+                                                          "ms":  46
+                                                      },
+                                                      {
+                                                          "name":  "package-maintainer-emails",
+                                                          "ms":  29
+                                                      },
+                                                      {
+                                                          "name":  "first-psirt",
+                                                          "ms":  14
+                                                      },
+                                                      {
+                                                          "name":  "corporate",
+                                                          "ms":  13
+                                                      },
+                                                      {
+                                                          "name":  "org-vdp-probe",
+                                                          "ms":  13
+                                                      },
+                                                      {
+                                                          "name":  "org-domain-inference",
+                                                          "ms":  13
+                                                      },
+                                                      {
+                                                          "name":  "product-alias",
+                                                          "ms":  8
+                                                      }
+                                                  ]
+                                    },
+                    "phasedCancellationShadow":  {
+                                                     "mode":  "shadow",
+                                                     "routingImpact":  "none",
+                                                     "eligible":  true,
+                                                     "checkpointMs":  1835,
+                                                     "decisiveRoute":  "owner-qualified",
+                                                     "deferredStepsAfterCheckpoint":  [
+
+                                                                                      ],
+                                                     "potentialAvoidedMs":  0,
+                                                     "guardrail":  "Observation only. Authoritative security.txt/DNS TXT and primary owner-policy checks are never cancellation candidates."
+                                                 }
+                },
+    "dataSources":  [
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:22.215Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-maintainer-emails",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:22.243Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "registry-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:22.375Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "repository-publisher-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:22.396Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:22.396Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "repo-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.633Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "product-alias",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-guess",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "gemini-org-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cna-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.641Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.642Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-hint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.642Z",
+                            "confidence":  1
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.648Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "org-vdp-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.648Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.648Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "first-psirt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.648Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:23.680Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "wikidata-org-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:24.045Z",
+                            "confidence":  3
+                        }
+                    ],
+    "chains":  [
+                   {
+                       "from":  "package:pypi:python-dateutil",
+                       "to":  "repository:https://github.com/dateutil/dateutil",
+                       "reason":  "PyPI project URL: Homepage"
+                   },
+                   {
+                       "from":  "repository:https://github.com/dateutil/dateutil",
+                       "to":  "organization:dateutil",
+                       "reason":  "GitHub repo owner: dateutil"
+                   }
+               ],
+    "contactGroups":  [
+                          {
+                              "entity":  "dateutil/dateutil",
+                              "entityKey":  "repository:github:dateutil/dateutil",
+                              "relation":  "vendor",
+                              "routeClass":  "authorized_agent",
+                              "rationale":  "Owner-authorized reporting route: vdp via GitHub.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://github.com/dateutil/dateutil/security/advisories/new",
+                                                   "confidence":  "medium",
+                                                   "source":  "github-security-md",
+                                                   "label":  "GitHub Private Vulnerability Reporting",
+                                                   "verified":  true,
+                                                   "entity":  "dateutil/dateutil",
+                                                   "entityKey":  "repository:github:dateutil/dateutil",
+                                                   "relation":  "vendor",
+                                                   "deliveryAgent":  "GitHub",
+                                                   "routeClass":  "authorized_agent"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Package maintainer — Unknown",
+                              "entityKey":  "maintainer:unknown",
+                              "relation":  "maintainer",
+                              "routeClass":  "responsible_operator",
+                              "rationale":  "Responsible steward/operator route: email.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "email",
+                                                   "value":  "gustavo@niemeyer.net",
+                                                   "confidence":  "medium",
+                                                   "source":  "pypi-registry",
+                                                   "purpose":  "reference",
+                                                   "label":  "Package Author: Unknown",
+                                                   "verified":  true,
+                                                   "entity":  "Package maintainer — Unknown",
+                                                   "entityKey":  "maintainer:unknown",
+                                                   "relation":  "maintainer",
+                                                   "routeClass":  "responsible_operator"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                              "entityKey":  "coordinator",
+                              "relation":  "coordinator",
+                              "routeClass":  "coordinator",
+                              "rationale":  "Coordination fallback: cert.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "cert",
+                                                   "value":  "https://www.kb.cert.org/vuls/report/",
+                                                   "confidence":  "low",
+                                                   "source":  "cert",
+                                                   "label":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "verified":  true,
+                                                   "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "entityKey":  "coordinator",
+                                                   "relation":  "coordinator",
+                                                   "routeClass":  "coordinator"
+                                               }
+                                           ]
+                          }
+                      ],
+    "routeSummary":  {
+                         "recommendedContactIndex":  0,
+                         "routeClass":  "authorized_agent",
+                         "headline":  "Authorized reporting route found",
+                         "strongLead":  false,
+                         "firstPartyFound":  false,
+                         "ownerRouteFound":  true,
+                         "coordinatorAvailable":  true
+                     },
+    "requestId":  "req_ae56d3c3-3df0-48e0-8894-1c45a6c5c0dd",
+    "timestamp":  "2026-12-16T21:04:24.049Z",
+    "notice":  {
+                   "code":  "keyless",
+                   "message":  "This lookup was made without an API key. A free API key raises your rate limits. How to get one: https://lookup.disclose.io/#developers",
+                   "url":  "https://lookup.disclose.io/#developers"
+               }
+}

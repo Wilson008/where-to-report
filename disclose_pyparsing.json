@@ -1,0 +1,442 @@
+﻿{
+    "input":  "pypi:pyparsing",
+    "assetType":  "package",
+    "status":  "complete",
+    "hasErrors":  false,
+    "attribution":  {
+                        "confidence":  "low",
+                        "organization":  "Pyparsing"
+                    },
+    "contacts":  [
+                     {
+                         "type":  "vdp",
+                         "purpose":  "instructions",
+                         "value":  "https://github.com/pyparsing/pyparsing/security/policy",
+                         "confidence":  "high",
+                         "source":  "github-security-md",
+                         "label":  "Repository Security Policy (SECURITY.md)",
+                         "verified":  true,
+                         "entity":  "pyparsing/pyparsing",
+                         "entityKey":  "repository:github:pyparsing/pyparsing",
+                         "relation":  "vendor",
+                         "routeClass":  "first_party"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://tidelift.com/security",
+                         "source":  "github-security-md",
+                         "verified":  true,
+                         "confidence":  "high",
+                         "entity":  "pyparsing/pyparsing",
+                         "entityKey":  "repository:github:pyparsing/pyparsing",
+                         "relation":  "vendor",
+                         "label":  "Disclosure route (repository policy)",
+                         "deliveryAgent":  "Tidelift",
+                         "routeClass":  "authorized_agent"
+                     },
+                     {
+                         "type":  "cert",
+                         "value":  "https://www.kb.cert.org/vuls/report/",
+                         "confidence":  "low",
+                         "source":  "cert",
+                         "label":  "CERT/CC (Global Coordinator; may redirect)",
+                         "verified":  true,
+                         "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                         "entityKey":  "coordinator",
+                         "relation":  "coordinator",
+                         "routeClass":  "coordinator"
+                     },
+                     {
+                         "type":  "vdp",
+                         "value":  "https://github.com/pyparsing/pyparsing/security/advisories/new",
+                         "confidence":  "medium",
+                         "source":  "github-security-md",
+                         "label":  "GitHub Private Vulnerability Reporting",
+                         "verified":  true,
+                         "purpose":  "reference",
+                         "entity":  "pyparsing/pyparsing",
+                         "entityKey":  "repository:github:pyparsing/pyparsing",
+                         "relation":  "vendor",
+                         "deliveryAgent":  "GitHub",
+                         "routeClass":  "authorized_agent"
+                     },
+                     {
+                         "type":  "email",
+                         "value":  "ptmcg.gm+pyparsing@gmail.com",
+                         "confidence":  "medium",
+                         "source":  "pypi-registry",
+                         "purpose":  "reference",
+                         "label":  "Package Author: Unknown",
+                         "verified":  true,
+                         "entity":  "Package maintainer — Unknown",
+                         "entityKey":  "maintainer:unknown",
+                         "relation":  "maintainer",
+                         "routeClass":  "responsible_operator"
+                     }
+                 ],
+    "details":  {
+                    "pypi":  {
+                                 "name":  "pyparsing",
+                                 "version":  "3.3.4",
+                                 "author":  null,
+                                 "authorEmail":  "Paul McGuire \u003cptmcg.gm+pyparsing@gmail.com\u003e",
+                                 "homepage":  null,
+                                 "projectUrls":  {
+                                                     "Documentation":  "https://pyparsing-docs.readthedocs.io/en/latest/",
+                                                     "Homepage":  "https://github.com/pyparsing/pyparsing/",
+                                                     "Source":  "https://github.com/pyparsing/pyparsing.git"
+                                                 },
+                                 "repositoryIdentities":  [
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "pyparsing",
+                                                                  "repo":  "pyparsing",
+                                                                  "url":  "https://github.com/pyparsing/pyparsing",
+                                                                  "source":  "https://github.com/pyparsing/pyparsing/"
+                                                              },
+                                                              {
+                                                                  "platform":  "github",
+                                                                  "owner":  "pyparsing",
+                                                                  "repo":  "pyparsing",
+                                                                  "url":  "https://github.com/pyparsing/pyparsing",
+                                                                  "source":  "https://github.com/pyparsing/pyparsing.git"
+                                                              }
+                                                          ],
+                                 "descriptionRepository":  {
+                                                               "outcome":  "structured-repository-present"
+                                                           },
+                                 "sourceOutcome":  "found",
+                                 "license":  null
+                             },
+                    "maintainerEmails":  {
+                                             "totalEmails":  1,
+                                             "orgDomains":  [
+
+                                                            ]
+                                         },
+                    "cert":  {
+                                 "inferredCountry":  null,
+                                 "resolution":  "universal",
+                                 "certName":  "CERT/CC"
+                             },
+                    "ownerContactFound":  true,
+                    "inputAdvice":  {
+                                        "assetType":  "package",
+                                        "normalized":  "pypi:pyparsing",
+                                        "explicit":  false,
+                                        "status":  "ready",
+                                        "code":  "interpreted",
+                                        "message":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "suggestion":  "Include the registry: npm:, pypi:, crates:, go:, maven:, gem: or composer:.",
+                                        "actions":  [
+
+                                                    ]
+                                    },
+                    "stepTimings":  {
+                                        "lookupWallMs":  1657,
+                                        "stepMsSum":  1777,
+                                        "unaccountedMs":  2,
+                                        "firstStrongContactMs":  1657,
+                                        "firstOwnerRouteMs":  1657,
+                                        "count":  20,
+                                        "steps":  [
+                                                      {
+                                                          "name":  "repo-dispatcher",
+                                                          "ms":  1006
+                                                      },
+                                                      {
+                                                          "name":  "wikidata-org-lookup",
+                                                          "ms":  420
+                                                      },
+                                                      {
+                                                          "name":  "registry-dispatcher",
+                                                          "ms":  228
+                                                      },
+                                                      {
+                                                          "name":  "bounty-platforms",
+                                                          "ms":  41
+                                                      },
+                                                      {
+                                                          "name":  "package-maintainer-emails",
+                                                          "ms":  23
+                                                      },
+                                                      {
+                                                          "name":  "first-psirt",
+                                                          "ms":  9
+                                                      },
+                                                      {
+                                                          "name":  "corporate",
+                                                          "ms":  8
+                                                      },
+                                                      {
+                                                          "name":  "org-vdp-probe",
+                                                          "ms":  8
+                                                      },
+                                                      {
+                                                          "name":  "org-domain-inference",
+                                                          "ms":  8
+                                                      },
+                                                      {
+                                                          "name":  "product-alias",
+                                                          "ms":  5
+                                                      }
+                                                  ]
+                                    },
+                    "phasedCancellationShadow":  {
+                                                     "mode":  "shadow",
+                                                     "routingImpact":  "none",
+                                                     "eligible":  true,
+                                                     "checkpointMs":  1657,
+                                                     "decisiveRoute":  "owner-qualified",
+                                                     "deferredStepsAfterCheckpoint":  [
+
+                                                                                      ],
+                                                     "potentialAvoidedMs":  0,
+                                                     "guardrail":  "Observation only. Authoritative security.txt/DNS TXT and primary owner-policy checks are never cancellation candidates."
+                                                 }
+                },
+    "dataSources":  [
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:24.947Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-maintainer-emails",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:24.970Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "registry-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:25.175Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "repository-publisher-policy",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:25.194Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:25.194Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "repo-dispatcher",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.181Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "product-alias",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  5
+                        },
+                        {
+                            "name":  "verified-security-policy-registry",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-guess",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "gemini-org-domain",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "cna-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "cert",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "research-threats",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  2
+                        },
+                        {
+                            "name":  "package-hint",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.186Z",
+                            "confidence":  1
+                        },
+                        {
+                            "name":  "corporate",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.190Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "org-vdp-probe",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.190Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "org-domain-inference",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.190Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "first-psirt",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.190Z",
+                            "confidence":  3
+                        },
+                        {
+                            "name":  "bounty-platforms",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.222Z",
+                            "confidence":  4
+                        },
+                        {
+                            "name":  "wikidata-org-lookup",
+                            "queried":  true,
+                            "timestamp":  "2026-12-16T21:04:26.602Z",
+                            "confidence":  3
+                        }
+                    ],
+    "chains":  [
+                   {
+                       "from":  "package:pypi:pyparsing",
+                       "to":  "repository:https://github.com/pyparsing/pyparsing",
+                       "reason":  "PyPI project URL: Homepage"
+                   },
+                   {
+                       "from":  "repository:https://github.com/pyparsing/pyparsing",
+                       "to":  "organization:pyparsing",
+                       "reason":  "GitHub repo owner: pyparsing"
+                   }
+               ],
+    "contactGroups":  [
+                          {
+                              "entity":  "pyparsing/pyparsing",
+                              "entityKey":  "repository:github:pyparsing/pyparsing",
+                              "relation":  "vendor",
+                              "routeClass":  "first_party",
+                              "rationale":  "First-party reporting route: vdp.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "vdp",
+                                                   "purpose":  "instructions",
+                                                   "value":  "https://github.com/pyparsing/pyparsing/security/policy",
+                                                   "confidence":  "high",
+                                                   "source":  "github-security-md",
+                                                   "label":  "Repository Security Policy (SECURITY.md)",
+                                                   "verified":  true,
+                                                   "entity":  "pyparsing/pyparsing",
+                                                   "entityKey":  "repository:github:pyparsing/pyparsing",
+                                                   "relation":  "vendor",
+                                                   "routeClass":  "first_party"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://tidelift.com/security",
+                                                   "source":  "github-security-md",
+                                                   "verified":  true,
+                                                   "confidence":  "high",
+                                                   "entity":  "pyparsing/pyparsing",
+                                                   "entityKey":  "repository:github:pyparsing/pyparsing",
+                                                   "relation":  "vendor",
+                                                   "label":  "Disclosure route (repository policy)",
+                                                   "deliveryAgent":  "Tidelift",
+                                                   "routeClass":  "authorized_agent"
+                                               },
+                                               {
+                                                   "type":  "vdp",
+                                                   "value":  "https://github.com/pyparsing/pyparsing/security/advisories/new",
+                                                   "confidence":  "medium",
+                                                   "source":  "github-security-md",
+                                                   "label":  "GitHub Private Vulnerability Reporting",
+                                                   "verified":  true,
+                                                   "purpose":  "reference",
+                                                   "entity":  "pyparsing/pyparsing",
+                                                   "entityKey":  "repository:github:pyparsing/pyparsing",
+                                                   "relation":  "vendor",
+                                                   "deliveryAgent":  "GitHub",
+                                                   "routeClass":  "authorized_agent"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "Package maintainer — Unknown",
+                              "entityKey":  "maintainer:unknown",
+                              "relation":  "maintainer",
+                              "routeClass":  "responsible_operator",
+                              "rationale":  "Responsible steward/operator route: email.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "email",
+                                                   "value":  "ptmcg.gm+pyparsing@gmail.com",
+                                                   "confidence":  "medium",
+                                                   "source":  "pypi-registry",
+                                                   "purpose":  "reference",
+                                                   "label":  "Package Author: Unknown",
+                                                   "verified":  true,
+                                                   "entity":  "Package maintainer — Unknown",
+                                                   "entityKey":  "maintainer:unknown",
+                                                   "relation":  "maintainer",
+                                                   "routeClass":  "responsible_operator"
+                                               }
+                                           ]
+                          },
+                          {
+                              "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                              "entityKey":  "coordinator",
+                              "relation":  "coordinator",
+                              "routeClass":  "coordinator",
+                              "rationale":  "Coordination fallback: cert.",
+                              "contacts":  [
+                                               {
+                                                   "type":  "cert",
+                                                   "value":  "https://www.kb.cert.org/vuls/report/",
+                                                   "confidence":  "low",
+                                                   "source":  "cert",
+                                                   "label":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "verified":  true,
+                                                   "entity":  "CERT/CC (Global Coordinator; may redirect)",
+                                                   "entityKey":  "coordinator",
+                                                   "relation":  "coordinator",
+                                                   "routeClass":  "coordinator"
+                                               }
+                                           ]
+                          }
+                      ],
+    "routeSummary":  {
+                         "recommendedContactIndex":  1,
+                         "routeClass":  "authorized_agent",
+                         "headline":  "Authorized reporting route found",
+                         "strongLead":  false,
+                         "firstPartyFound":  true,
+                         "ownerRouteFound":  true,
+                         "coordinatorAvailable":  true
+                     },
+    "requestId":  "req_8b00b3fa-c4ad-4d38-822f-73caefe67243",
+    "timestamp":  "2026-12-16T21:04:26.605Z",
+    "notice":  {
+                   "code":  "keyless",
+                   "message":  "This lookup was made without an API key. A free API key raises your rate limits. How to get one: https://lookup.disclose.io/#developers",
+                   "url":  "https://lookup.disclose.io/#developers"
+               }
+}
